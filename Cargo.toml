@@ -1,0 +1,24 @@
+[package]
+name = "auth_task_app"
+version = "0.1.0"
+authors = ["Zacchaeus-oluwole <zacchaeusoluwole@gmail.com>"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+dioxus = { version = "0.7.9", features = [] }
+dioxus-router = "0.7.9"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.150"
+uuid = { version = "1.23.4", features = ["v4", "serde"] }
+chrono = { version = "0.4.45", features = ["serde"] }
+reqwest = { version = "0.13.4", features = ["json"] }
+dirs = "6.0.0"
+
+
+[features]
+default = ["desktop"]
+web = ["dioxus/web"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]
